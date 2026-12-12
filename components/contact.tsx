@@ -4,7 +4,7 @@ import { useActionState } from 'react'
 import { ArrowUpRight, Loader2, Mail, Send } from 'lucide-react'
 import { sendContactMessage, type ContactState } from '@/app/actions/contact'
 import { githubProfileUrl, siteConfig } from '@/lib/site-config'
-import { GithubIcon, LinkedinIcon } from './brand-icons'
+import { GithubIcon, LinkedinIcon, LinktreeIcon } from './brand-icons'
 import { Reveal } from './reveal'
 
 const initialState: ContactState = { status: 'idle' }
@@ -19,6 +19,7 @@ export function Contact() {
     { label: 'Email', value: siteConfig.email, href: `mailto:${siteConfig.email}`, icon: <Mail className="size-4" aria-hidden="true" /> },
     { label: 'LinkedIn', value: siteConfig.linkedinUrl ? 'in/souhardya-dey' : 'Coming soon', href: siteConfig.linkedinUrl, icon: <LinkedinIcon className="size-4" /> },
     { label: 'GitHub', value: githubProfileUrl ? `@${siteConfig.githubUsername}` : 'Coming soon', href: githubProfileUrl, icon: <GithubIcon className="size-4" /> },
+    { label: 'Linktree', value: siteConfig.linktreeUrl ? 'linktr.ee/Maharaj006' : 'Coming soon', href: siteConfig.linktreeUrl, icon: <LinktreeIcon className="size-4" /> },
   ]
 
   return (

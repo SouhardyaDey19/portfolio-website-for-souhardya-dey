@@ -15,6 +15,7 @@ export const siteConfig = {
   /** Replace with your real contact details. */
   email: 'hello@example.com',
   linkedinUrl: 'https://www.linkedin.com/in/souhardya-dey-610561358/' as string | null,
+  linktreeUrl: 'https://linktr.ee/Maharaj006' as string | null,
 
   /** Your GitHub username. Powers the GitHub activity section. */
   githubUsername: 'SouhardyaDey19' as string,

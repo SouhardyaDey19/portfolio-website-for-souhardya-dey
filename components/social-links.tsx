@@ -1,10 +1,11 @@
 import { githubProfileUrl, siteConfig } from '@/lib/site-config'
 import { cn } from '@/lib/utils'
-import { GithubIcon, LinkedinIcon } from './brand-icons'
+import { GithubIcon, LinkedinIcon, LinktreeIcon } from './brand-icons'
 
 export const socialLinks = [
   { label: 'GitHub', href: githubProfileUrl, Icon: GithubIcon },
   { label: 'LinkedIn', href: siteConfig.linkedinUrl, Icon: LinkedinIcon },
+  { label: 'Linktree', href: siteConfig.linktreeUrl, Icon: LinktreeIcon },
 ].filter((s): s is { label: string; href: string; Icon: typeof GithubIcon } => Boolean(s.href))
 
 export function SocialLinks({
